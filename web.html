@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projection Sorcery - Access Restricted</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #0b0d12;
+            color: #c0c5d0;
+            font-family: 'JetBrains Mono', monospace;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            background: rgba(18, 22, 30, 0.7);
+            border: 1px solid rgba(165, 80, 255, 0.2);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 30px rgba(165, 80, 255, 0.05);
+            max-width: 450px;
+            width: 90%;
+        }
+        .error-code {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #a550ff;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px rgba(165, 80, 255, 0.4);
+        }
+        h1 {
+            font-size: 1.1rem;
+            color: #fff;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        p {
+            font-size: 0.85rem;
+            color: #8b94a0;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+        .terminal-box {
+            background: #06080a;
+            border: 1px solid #21262d;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: #ff7b72;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="error-code">403</div>
+        <h1>ACCESS NOT ACCESSIBLE</h1>
+        <p>This endpoint is restricted. Direct browser navigation is prohibited. This script can only be executed via Roblox environment loadstring requests.</p>
+        <div class="terminal-box">
+            &gt; error: unauthorized_client_origin<br>
+            &gt; status: execution_blocked
+        </div>
+    </div>
+
+    <script>
+        // If someone is viewing via a browser, check if they are trying to load it as a script 
+        // Or if you host this on Vercel/Netlify/Cloudflare Workers, use backend routing below.
+    </script>
+</body>
+</html>
